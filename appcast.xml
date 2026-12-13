@@ -60,5 +60,13 @@
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Vnedrenec/VoiceInk/releases/download/v2.27/VoiceInk-v2.27.zip" length="41611388" type="application/octet-stream" sparkle:edSignature="xlQdzgi1gi+av2OHv/ElHJnuCa2ELxBLTTa+F3RnV9Lcsq95DylVEvsmFeOPddRYxiPnzHyOgQ8tu2ASepxCAQ=="/>
         </item>
+        <item>
+            <title>2.30</title>
+            <pubDate>Sun, 13 Dec 2026 15:25:31 +0000</pubDate>
+            <sparkle:version>23000</sparkle:version>
+            <sparkle:shortVersionString>2.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Vnedrenec/VoiceInk/releases/download/v2.30/VoiceInk-v2.30.zip" length="45521893" type="application/octet-stream" sparkle:edSignature="qnxlglFoRM0bbbMI4HxtKy9sPmNtxs/098Srt5qMAhC1wp9R8tHyZsTdacIja0a1DgrJ67wZxT/FaJkNPr6VCg=="/>
+        </item>
     </channel>
 </rss>
